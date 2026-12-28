@@ -1,0 +1,6 @@
+{
+  "name": "Numeric Portrait",
+  "description": "An interactive monochrome portrait composed entirely of animated numbers, synchronized to Snowman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
